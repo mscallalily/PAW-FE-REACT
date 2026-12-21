@@ -1,0 +1,10 @@
+{
+  "description": "Create and refine custom designs with an intuitive workspace for turning creative ideas into polished visuals.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
